@@ -1,0 +1,69 @@
+[        ] ======================================================================
+[        ]   COMPREHENSIVE QA TESTING - MTL Financial Ltd
+[        ] ======================================================================
+[        ] Test Started: 2026-03-17T09:39:57.097747
+
+[        ] ======================================================================
+[        ]   PHASE 1: DEPENDENCY VALIDATION
+[        ] ======================================================================
+[✓ PASS  ] Import psycopg2
+[✓ PASS  ] Import requests
+[✓ PASS  ] Import openpyxl
+[✓ PASS  ] Import db module
+[✓ PASS  ] Import run module
+[✓ PASS  ] Import sic_discovery
+[✓ PASS  ] Import pipeline_runner
+[        ] ======================================================================
+[        ]   PHASE 2: DATABASE VALIDATION
+[        ] ======================================================================
+[✓ PASS  ] Database functions import
+[✗ FAIL  ] DATABASE_URL environment variable
+[   INFO ] Required for Render cron execution
+[✓ PASS  ] get_latest_search() signature
+[✓ PASS  ] add_search() has query param
+[✓ PASS  ] add_search() has params param
+[        ] ======================================================================
+[        ]   PHASE 3: CONFIGURATION VALIDATION
+[        ] ======================================================================
+[INFO    ] Testing discovery with sector: 'fire safety systems'
+[WARN    ] No API key available - deferring discover() test
+[✓ PASS  ] Configuration discovery
+[   INFO ] Deferred to Render execution
+[        ] ======================================================================
+[        ]   PHASE 4: PIPELINE LOGIC VALIDATION
+[        ] ======================================================================
+[✓ PASS  ] run.py --companies argument
+[✓ PASS  ] run.py --sector argument
+[✓ PASS  ] run.py --search-query argument
+[✓ PASS  ] run.py --max-companies argument
+[✓ PASS  ] Excel sheet: Full pipeline
+[✓ PASS  ] Excel sheet: Top 30 profiles
+[✓ PASS  ] Excel sheet: Director contacts
+[✓ PASS  ] Excel sheet: Financials
+[✓ PASS  ] Excel sheet: Bolt-on analysis
+[✓ PASS  ] Excel sheet: Sell Signals
+[✓ PASS  ] Excel sheet: Digital Health
+[✓ PASS  ] Excel sheet: Regulatory
+[        ] ======================================================================
+[        ]   PHASE 5: INTEGRATION VALIDATION
+[        ] ======================================================================
+[✓ PASS  ] pipeline_runner imports get_latest_search
+[✓ PASS  ] pipeline_runner has auto-discovery logic
+[✓ PASS  ] pipeline_runner calls get_latest_search()
+[✓ PASS  ] streamlit_app imports add_search
+[✓ PASS  ] streamlit_app calls add_search()
+[        ] ======================================================================
+[        ]   TEST SUMMARY
+[        ] ======================================================================
+[        ] 
+[RESULT  ] Tests Passed: 29/30
+[RESULT  ] Pass Rate: 96.7%
+[        ] 
+[✗ FAILURE] 1 test(s) FAILED - Review required
+[        ] Test Completed: 2026-03-17T09:39:57.596277
+[        ] ======================================================================
+[        ]   NEXT STEPS
+[        ] ======================================================================
+[        ] 1. Review failed tests above
+[        ] 2. Fix issues
+[        ] 3. Re-run this test

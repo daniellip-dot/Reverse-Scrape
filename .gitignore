@@ -1,0 +1,32 @@
+# Data
+*.db
+*.sqlite3
+data/companies_house.db
+datasets/uk_companies_full/*.zip
+
+# Output
+output/
+*.xlsx
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# Pipeline completion metadata (temporary files processed by email worker)
+pipeline_completions/
